@@ -1,0 +1,1 @@
+Cancer, your on-call pager will stay silent all week — because the alerting system went down with everything else.
